@@ -13,7 +13,7 @@ public static class TimeSpanExtensions
     {
         ///  <summary>  
         ///  Returns the TimeSpan object as a string using the provided format string.  
-        ///  Currently supports:  
+        ///  Currently, supports:  
         ///  d  - Days
         ///  h  - Hours  
         ///  m  - Minutes  
@@ -25,7 +25,7 @@ public static class TimeSpanExtensions
         ///  </summary>
         ///  <param name="Format">The format string</param>
         /// <param name="FixedUnit">The time units below the given unit(including itself) will be displayed even if the time value is zero.</param>
-        /// <param name="TrimLeadingNonNumerics">Set this to false for leading non numeric characters not to be trimmed. The default value is true.</param>
+        /// <param name="TrimLeadingNonNumerics">Set this to false for leading non-numeric characters not to be trimmed. The default value is true.</param>
         /// <returns>Formatted string representation of the TimeSpan</returns>  
         public string ToStringExtended(string Format, TimeUnit? FixedUnit = null, bool TrimLeadingNonNumerics = true)
         {
@@ -41,7 +41,7 @@ public static class TimeSpanExtensions
                     {
                         if (I < Format.Length - 1 && Format[I + 1] == 'd')
                         {
-                            if (This.Days < 10) StringBuilder.AppendFormat("0{0}", This.Hours);
+                            if (This.Days < 10) StringBuilder.AppendFormat("0{0}", This.Days);
                             else StringBuilder.Append(This.Days);
                             I++;
                         }
